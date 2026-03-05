@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { Analytics } from "@vercel/analytics/react";
 
 /* ─── DATA ──────────────────────────────────────────────────── */
 const TV_N2 = {
@@ -741,6 +742,7 @@ export default function App() {
         </div>
         <div style={{ fontFamily: T.mono, fontSize: 9, color: T.textDim }}>{c.footer2}</div>
       </footer>
+      <Analytics />
     </div>
   );
 }
